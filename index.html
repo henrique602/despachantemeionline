@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>B.R.E. Minas Representações LTDA — Soluções em Representação Comercial</title>
+  <meta name="description" content="B.R.E. Minas Representações LTDA — empresa de representação comercial com mais de 25 anos de experiência em Minas Gerais, oferecendo soluções personalizadas e atendimento profissional." />
+  <meta name="theme-color" content="#004aad" />
+  <style>
+    :root {
+      --accent: #004aad;
+      --accent-dark: #003377;
+      --bg: #f4f7fb;
+      --text: #1a1a1a;
+      --muted: #666;
+      --white: #fff;
+    }
+    * {box-sizing: border-box; margin: 0; padding: 0;}
+    body {font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--text);}
+    header {background: var(--accent); color: var(--white); padding: 20px;}
+    .container {max-width: 1100px; margin: 0 auto; padding: 20px;}
+    nav a {color: #fff; text-decoration: none; margin-left: 20px; font-weight: 600;}
+    nav a:hover {text-decoration: underline;}
+    .hero {padding: 60px 0; display: grid; grid-template-columns: 1fr 400px; gap: 40px; align-items: center;}
+    .hero h1 {font-size: 34px; margin-bottom: 12px;}
+    .hero p {color: var(--muted); margin-bottom: 20px;}
+    .btn {background: var(--accent); color: #fff; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 600;}
+    .btn:hover {background: var(--accent-dark);}
+    .card {background: var(--white); border-radius: 12px; padding: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);}
+    section {margin-bottom: 40px;}
+    footer {background: #fff; border-top: 1px solid #e6e6e6; text-align: center; padding: 20px; color: var(--muted);}
+    @media (max-width: 900px) {.hero {grid-template-columns: 1fr;}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+      <div style="font-size: 20px; font-weight: 700;">B.R.E. Minas Representações LTDA</div>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+        <a href="#privacidade">Privacidade</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Representação Comercial com Confiança e Experiência</h1>
+        <p>A <strong>B.R.E. Minas Representações LTDA</strong> atua há mais de 25 anos no setor de representação comercial, oferecendo soluções eficientes e atendimento personalizado em Minas Gerais.</p>
+        <a href="#contato" class="btn">Entre em Contato</a>
+      </div>
+      <div class="card">
+        <h3>Informações da Empresa</h3>
+        <ul style="line-height:1.7;color:var(--muted);margin-top:10px">
+          <li><strong>CNPJ:</strong> 03.644.118/0001-40</li>
+          <li><strong>IE:</strong> 074066944.00-16 (MG)</li>
+          <li><strong>Situação:</strong> Ativa</li>
+          <li><strong>Fundação:</strong> 11/02/2000</li>
+          <li><strong>Capital Social:</strong> R$ 20.000,00</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sobre" class="card">
+      <h2>Sobre a Empresa</h2>
+      <p>A <strong>B.R.E. Minas Representações LTDA</strong> é uma empresa de pequeno porte sediada em <strong>Bom Despacho - MG</strong>, especializada em representação comercial de marcas reconhecidas no mercado nacional. Nosso objetivo é conectar indústrias e clientes com eficiência, ética e resultados sustentáveis.</p>
+    </section>
+
+    <section id="servicos" class="card">
+      <h2>Serviços Oferecidos</h2>
+      <ul style="line-height:1.8;color:var(--muted);">
+        <li>Representação comercial de produtos e serviços;</li>
+        <li>Gestão de carteira de clientes corporativos;</li>
+        <li>Negociação e acompanhamento de pedidos;</li>
+        <li>Suporte técnico e pós-venda;</li>
+        <li>Atendimento personalizado em todo o estado de Minas Gerais.</li>
+      </ul>
+    </section>
+
+    <section id="contato" class="card">
+      <h2>Contato</h2>
+      <p>Entre em contato com nossa equipe para informações comerciais, suporte ou parcerias.</p>
+      <p><strong>E-mail:</strong> contato@breminas.com.br<br>
+      <strong>Telefone:</strong> (31) 327X-XXXX<br>
+      <strong>Endereço:</strong> Rua Doutor Cisalpino Marques Gontijo, 764 — Bairro São José — Bom Despacho/MG — CEP 35600-000</p>
+
+      <form onsubmit="return enviar(event)" style="margin-top:12px;">
+        <input id="nome" type="text" placeholder="Seu nome" required style="width:100%;padding:10px;margin-bottom:10px;border:1px solid #ccc;border-radius:6px" />
+        <input id="email" type="email" placeholder="Seu e-mail" required style="width:100%;padding:10px;margin-bottom:10px;border:1px solid #ccc;border-radius:6px" />
+        <textarea id="mensagem" rows="4" placeholder="Mensagem" required style="width:100%;padding:10px;border:1px solid #ccc;border-radius:6px"></textarea>
+        <button type="submit" class="btn" style="margin-top:10px">Enviar mensagem</button>
+      </form>
+    </section>
+
+    <section id="privacidade" class="card">
+      <h2>Política de Privacidade e LGPD</h2>
+      <p>Última atualização: 13/11/2025</p>
+      <p>A <strong>B.R.E. Minas Representações LTDA</strong> respeita sua privacidade. Coletamos apenas as informações necessárias para comunicação e prestação de serviços. Os dados pessoais são tratados conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e não são compartilhados com terceiros sem consentimento.</p>
+      <p>Para exercer seus direitos de titular (acesso, correção, exclusão), envie um e-mail para <strong>contato@breminas.com.br</strong>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 B.R.E. Minas Representações LTDA — CNPJ: 03.644.118/0001-40 — IE: 074066944.00-16 — Bom Despacho/MG</p>
+  </footer>
+
+  <script>
+    function enviar(e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value;
+      const email = document.getElementById('email').value;
+      const msg = document.getElementById('mensagem').value;
+      window.location.href = `mailto:contato@breminas.com.br?subject=Contato de ${encodeURIComponent(nome)}&body=${encodeURIComponent(msg)}%0A%0AE-mail: ${encodeURIComponent(email)}`;
+    }
+  </script>
+</body>
+</html>
